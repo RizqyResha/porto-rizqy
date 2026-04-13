@@ -1,6 +1,8 @@
 {
-  "name": "Helpr",
-  "image": "/projects/helpr.webp",
-  "link": "https://helpr.hrcd.fr/",
-  "release": "2023"
+  "name": "Ajinomoto Web BPK",
+  "image": "/projects/ajinomoto-bpk.png",
+  "link": "/projects/ajinomoto-bpk.png",
+  "release": "Manufacturing",
+  "date": "2025",
+  "featured": true
 }

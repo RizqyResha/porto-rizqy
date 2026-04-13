@@ -1,0 +1,49 @@
+{
+  "title": "FAQ",
+  "subtitle": "Jawaban singkat tentang latar belakang dan fokus saya",
+  "faqQuestions": [
+    {
+      "title": "Pengalaman",
+      "questions": [
+        {
+          "label": "Sistem seperti apa yang pernah Anda kerjakan?",
+          "content": "Saya pernah mengerjakan sistem end-to-end untuk institusi manufaktur, enterprise, dan pemerintahan, termasuk sistem HR internal, platform middleware integration, portal informasi publik, dan aplikasi digital workflow."
+        },
+        {
+          "label": "Apa peran inti Anda?",
+          "content": "Peran inti saya adalah software engineering dengan fokus pada backend development, system integration, desain REST API, dan pengembangan aplikasi web yang scalable."
+        }
+      ]
+    },
+    {
+      "title": "Fokus Teknis",
+      "questions": [
+        {
+          "label": "Teknologi apa yang paling sering Anda gunakan?",
+          "content": "Saya rutin bekerja dengan Node.js, .NET, React, Angular, Laravel, PostgreSQL, MariaDB, dan Prisma, tergantung kebutuhan proyek dan lingkungan delivery."
+        },
+        {
+          "label": "Area teknis apa yang sedang Anda dalami?",
+          "content": "Saat ini saya memperluas fokus ke DevOps, terutama CI/CD, automation, deployment workflow, dan cloud infrastructure."
+        },
+        {
+          "label": "Masalah seperti apa yang Anda senangi untuk diselesaikan?",
+          "content": "Saya senang menyelesaikan bottleneck operasional melalui automation, API integration, reporting system, dan alur data yang lebih baik antar tim maupun antar sistem."
+        }
+      ]
+    },
+    {
+      "title": "Arah Profesional",
+      "questions": [
+        {
+          "label": "Peluang seperti apa yang terbuka untuk Anda?",
+          "content": "Saya terbuka untuk peluang software engineering, kolaborasi teknis, serta proyek yang melibatkan backend system, integrasi, aplikasi enterprise, dan transformasi digital."
+        },
+        {
+          "label": "Apa yang mendefinisikan pendekatan Anda terhadap software work?",
+          "content": "Saya menilai reliability, maintainability, dan dampak bisnis yang nyata sebagai hal utama. Pendekatan saya adalah membangun solusi yang membuat proses lebih jelas, lebih cepat, dan lebih mudah dijalankan."
+        }
+      ]
+    }
+  ]
+}

@@ -1,26 +1,26 @@
 export default defineAppConfig({
   global: {
-    meetingLink: 'https://cal.com/hugorcd/15min',
-    available: true,
+    meetingLink: '',
+    available: false,
   },
   profile: {
-    name: 'Hugo Richard',
-    job: 'Frontend Architect and Designer',
-    email: 'contact@hrcd.fr',
-    phone: '(+33) 6 21 56 22 18',
-    picture: 'https://avatars.githubusercontent.com/u/71938701?v=4',
+    name: 'Rizqy Resha Prameswara',
+    job: 'Software Engineer',
+    email: 'rizqyresha22@gmail.com',
+    phone: 'South Tangerang, Indonesia',
+    picture: '/profile/rizqy-profile.jpeg',
   },
   socials: {
-    github: 'https://github.com/HugoRCD',
-    twitter: 'https://twitter.com/HugoRCD__',
-    linkedin: 'https://www.linkedin.com/in/hugo-richard-0801',
-    instagram: 'https://www.instagram.com/hugo.rcd_',
-    spotify: 'https://open.spotify.com/user/yuvl0zpp3bpx4hne1ag7huten?si=df7ee2777c0c4fc4',
+    github: '',
+    twitter: '',
+    linkedin: '',
+    instagram: '',
+    spotify: '',
   },
   seo: {
-    title: 'Canvas a Nuxt portfolio template',
-    description: 'Canvas is a simple but beautiful portfolio template for designers and developers built with Nuxt and Tailwind CSS. Made with ❤️ by HugoRCD',
-    url: 'https://canvas.hrcd.fr',
+    title: 'Rizqy Resha Prameswara | Software Engineer',
+    description: 'Portfolio of Rizqy Resha Prameswara, a software engineer focused on scalable web applications, system integration, and digital transformation.',
+    url: 'http://localhost:3000',
   },
   ui: {
     colors: {

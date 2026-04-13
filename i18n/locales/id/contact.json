@@ -1,0 +1,20 @@
+{
+  "title": "Hubungi saya",
+  "description": "Mari diskusikan sistem, integrasi, atau proyek software Anda berikutnya.",
+  "fullname": "Nama lengkap",
+  "email": "Email",
+  "phone": "Nomor telepon",
+  "subject": "Subjek pesan",
+  "message": "Pesan",
+  "submit": "Kirim",
+  "disabled": "Anda harus mengatur API key Resend",
+  "success": "Pesan Anda berhasil dikirim",
+  "error": "Terjadi kesalahan saat mengirim pesan",
+  "budget": "Anggaran",
+  "subject_types": {
+    "project": "Diskusi proyek",
+    "bug": "Laporkan bug",
+    "question": "Ajukan pertanyaan",
+    "other": "Lainnya"
+  }
+}

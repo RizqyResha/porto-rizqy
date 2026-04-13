@@ -1,31 +1,31 @@
 import { defineCollection, z } from '@nuxt/content'
 import { asSeoCollection } from '@nuxtjs/seo/content'
 
-const commonContentSchema = z.object({
+const createCommonContentSchema = () => z.object({
   title: z.string().nonempty(),
   description: z.string().nonempty(),
   date: z.string().nonempty(),
 })
 
-const commonArticleSchema = z.object({
+const createCommonArticleSchema = () => z.object({
   title: z.string().nonempty(),
   description: z.string().nonempty(),
   date: z.string().nonempty(),
-  image: z.string().url(),
+  image: z.string().nonempty(),
   readingTime: z.string().nonempty(),
   tags: z.array(z.string().nonempty()),
 })
 
-const commonProjectSchema = z.object({
+const createCommonProjectSchema = () => z.object({
   name: z.string().nonempty(),
   image: z.string().url(),
-  link: z.string().url(),
+  link: z.string().nonempty(),
   release: z.string().nonempty(),
   date: z.string().nonempty(),
   featured: z.boolean().optional(),
 })
 
-const commonFaqSchema = z.object({
+const createCommonFaqSchema = () => z.object({
   title: z.string().nonempty(),
   subtitle: z.string().nonempty(),
   faqQuestions: z.array(
@@ -42,60 +42,76 @@ const commonFaqSchema = z.object({
 })
 
 export const collections = {
-  content_en: defineCollection(
-    asSeoCollection({
-      type: 'page',
-      source: {
-        include: 'en/**/*.md',
-        exclude: ['en/articles/*.md'],
-        prefix: '/en',
-      },
-      schema: commonContentSchema,
-    }),
-  ),
-  content_fr: defineCollection(
-    asSeoCollection({
-      type: 'page',
-      source: {
-        include: 'fr/**/*.md',
-        exclude: ['fr/articles/*.md'],
-        prefix: '/fr',
-      },
-      schema: commonContentSchema,
-    }),
-  ),
-  articles_en: defineCollection(
-    asSeoCollection({
-      type: 'page',
-      source: {
-        include: 'en/articles/*.md',
-        prefix: '/en/articles',
-      },
-      schema: commonArticleSchema,
-    }),
-  ),
-  articles_fr: defineCollection(
-    asSeoCollection({
-      type: 'page',
-      source: {
-        include: 'fr/articles/*.md',
-        prefix: '/fr/articles',
-      },
-      schema: commonArticleSchema,
-    }),
-  ),
+  content_en: defineCollection({
+    type: 'page',
+    source: {
+      include: 'en/**/*.md',
+      exclude: ['en/articles/*.md'],
+      prefix: '/en',
+    },
+    schema: createCommonContentSchema(),
+  }),
+  content_fr: defineCollection({
+    type: 'page',
+    source: {
+      include: 'fr/**/*.md',
+      exclude: ['fr/articles/*.md'],
+      prefix: '/fr',
+    },
+    schema: createCommonContentSchema(),
+  }),
+  content_id: defineCollection({
+    type: 'page',
+    source: {
+      include: 'id/**/*.md',
+      exclude: ['id/articles/*.md'],
+      prefix: '/id',
+    },
+    schema: createCommonContentSchema(),
+  }),
+  articles_en: defineCollection({
+    type: 'page',
+    source: {
+      include: 'en/articles/*.md',
+      prefix: '/en/articles',
+    },
+    schema: createCommonArticleSchema(),
+  }),
+  articles_fr: defineCollection({
+    type: 'page',
+    source: {
+      include: 'fr/articles/*.md',
+      prefix: '/fr/articles',
+    },
+    schema: createCommonArticleSchema(),
+  }),
+  articles_id: defineCollection({
+    type: 'page',
+    source: {
+      include: 'id/articles/*.md',
+      prefix: '/id/articles',
+    },
+    schema: createCommonArticleSchema(),
+  }),
   projects_en: defineCollection(
     asSeoCollection({
       type: 'data',
       source: 'en/projects/*.json',
-      schema: commonProjectSchema,
+      schema: createCommonProjectSchema(),
     }),
   ),
   projects_fr: defineCollection(
     asSeoCollection({
       type: 'data',
       source: 'fr/projects/*.json',
-      schema: commonProjectSchema,
+      schema: createCommonProjectSchema(),
+    }),
+  ),
+  projects_id: defineCollection(
+    asSeoCollection({
+      type: 'data',
+      source: 'id/projects/*.json',
+      schema: createCommonProjectSchema(),
     }),
   ),
   stack: defineCollection({
@@ -114,11 +130,16 @@ export const collections = {
   faq_en: defineCollection({
     type: 'data',
     source: 'en/faq.json',
-    schema: commonFaqSchema,
+    schema: createCommonFaqSchema(),
   }),
   faq_fr: defineCollection({
     type: 'data',
     source: 'fr/faq.json',
-    schema: commonFaqSchema,
+    schema: createCommonFaqSchema(),
+  }),
+  faq_id: defineCollection({
+    type: 'data',
+    source: 'id/faq.json',
+    schema: createCommonFaqSchema(),
   }),
 }

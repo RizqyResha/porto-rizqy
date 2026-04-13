@@ -98,6 +98,7 @@ export default defineNuxtConfig({
     locales: [
       { code: 'en', name: 'English', language: 'en-US' },
       { code: 'fr', name: 'French', language: 'fr-FR' },
+      { code: 'id', name: 'Indonesia', language: 'id-ID' },
     ],
     detectBrowserLanguage: {
       useCookie: true,

@@ -1,94 +1,64 @@
 {
   "items": [
     {
-      "name": "Nuxt",
-      "link": "https://nuxt.com/",
-      "icon": "custom:nuxt"
+      "name": "JavaScript",
+      "link": "https://developer.mozilla.org/en-US/docs/Web/JavaScript",
+      "icon": "simple-icons:javascript"
     },
     {
-      "name": "Vue",
-      "link": "https://vuejs.org/",
-      "icon": "custom:vue"
+      "name": "Node.js",
+      "link": "https://nodejs.org/",
+      "icon": "simple-icons:nodedotjs"
     },
     {
-      "name": "Nest",
-      "link": "https://nestjs.com/",
-      "icon": "custom:nest"
+      "name": "React",
+      "link": "https://react.dev/",
+      "icon": "simple-icons:react"
     },
     {
-      "name": "TailwindCSS",
-      "link": "https://tailwindcss.com/",
-      "icon": "custom:tailwind"
+      "name": "Angular",
+      "link": "https://angular.dev/",
+      "icon": "simple-icons:angular"
     },
     {
-      "name": "Prisma",
+      "name": "Laravel",
+      "link": "https://laravel.com/",
+      "icon": "simple-icons:laravel"
+    },
+    {
+      "name": ".NET",
+      "link": "https://dotnet.microsoft.com/",
+      "icon": "simple-icons:dotnet"
+    },
+    {
+      "name": "PostgreSQL",
+      "link": "https://www.postgresql.org/",
+      "icon": "simple-icons:postgresql"
+    },
+    {
+      "name": "MariaDB",
+      "link": "https://mariadb.org/",
+      "icon": "simple-icons:mariadb"
+    },
+    {
+      "name": "Prisma ORM",
       "link": "https://www.prisma.io/",
-      "icon": "custom:prisma"
+      "icon": "simple-icons:prisma"
     },
     {
-      "name": "Vercel",
-      "link": "https://vercel.com/",
-      "icon": "custom:vercel"
+      "name": "Python",
+      "link": "https://www.python.org/",
+      "icon": "simple-icons:python"
     },
     {
-      "name": "Linear",
-      "link": "https://linear.app/",
-      "icon": "custom:linear"
-    },
-    {
-      "name": "Arc",
-      "link": "https://arc.net/",
-      "icon": "custom:arc"
-    },
-    {
-      "name": "Raycast",
-      "link": "https://raycast.com/",
-      "icon": "custom:raycast"
-    },
-    {
-      "name": "Notion",
-      "link": "https://www.notion.so/",
-      "icon": "custom:notion"
-    },
-    {
-      "name": "Cron",
-      "link": "https://calendar.cron.com/",
-      "icon": "custom:cron"
-    },
-    {
-      "name": "Spark",
-      "link": "https://sparkmailapp.com/",
-      "icon": "custom:spark"
-    },
-    {
-      "name": "1Password",
-      "link": "https://1password.com/",
-      "icon": "custom:onepassword"
-    },
-    {
-      "name": "Fig",
-      "link": "https://fig.io/",
-      "icon": "custom:fig"
+      "name": "Ubuntu",
+      "link": "https://ubuntu.com/",
+      "icon": "simple-icons:ubuntu"
     },
     {
       "name": "Figma",
       "link": "https://www.figma.com/",
       "icon": "custom:figma"
-    },
-    {
-      "name": "Photoshop",
-      "link": "https://www.adobe.com/products/photoshop.html",
-      "icon": "custom:photoshop"
-    },
-    {
-      "name": "Illustrator",
-      "link": "https://www.adobe.com/products/illustrator.html",
-      "icon": "custom:illustrator"
-    },
-    {
-      "name": "Lightroom",
-      "link": "https://www.adobe.com/products/photoshop-lightroom.html",
-      "icon": "custom:lightroom"
     }
   ]
 }

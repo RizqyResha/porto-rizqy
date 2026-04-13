@@ -1,6 +1,7 @@
 {
-  "name": "Maison Hochard",
-  "image": "/projects/maison-hochard.webp",
-  "link": "https://mh.hrcd.fr/",
-  "release": "2022"
+  "name": "HCI Middleware",
+  "image": "/projects/hci-middleware.png",
+  "link": "/projects/hci-middleware.png",
+  "release": "Integration",
+  "date": "2025"
 }

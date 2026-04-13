@@ -1,0 +1,16 @@
+{
+  "title": "Tulisan",
+  "description": "Kumpulan tulisan saya",
+  "empty": "Belum ada tulisan saat ini",
+  "not_found": "Tulisan tidak ditemukan",
+  "not_found_description": "Tulisan yang Anda cari tidak ditemukan.",
+  "back_link": "Kembali ke daftar tulisan",
+  "readingTime": "menit baca",
+  "share": "Bagikan artikel",
+  "copy_link": "Salin tautan",
+  "search_article": "Cari artikel",
+  "blog": "Blog",
+  "unknown_author": "Penulis tidak diketahui",
+  "show_search": "Cari",
+  "hide_search": "Sembunyikan pencarian"
+}

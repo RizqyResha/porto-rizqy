@@ -1,51 +1,47 @@
 {
   "title": "FAQ",
-  "subtitle": "Questions qu'on me pose souvent",
+  "subtitle": "Quick answers about my background and focus",
   "faqQuestions": [
     {
-      "title": "Services",
+      "title": "Experience",
       "questions": [
         {
-          "label": "Quels services je propose?",
-          "content": "Je propose principalement des services de développement web et mobile, mais aussi de design et de consulting web. Mon objectif est de vous aider à créer des produits de qualité, qui répondent à vos besoins et à ceux de vos utilisateurs."
+          "label": "What kind of systems have you worked on?",
+          "content": "I have worked on end-to-end systems for manufacturing, enterprise, and government institutions, including internal HR systems, middleware integration platforms, public information portals, and digital workflow applications."
         },
         {
-          "label": "Peux-tu m'aider à apprendre à faire un site web?",
-          "content": "Je ne propose pas de cours pour le moment, mais je peux vous recommander des ressources et conseils pour vous orienter au mieux dans votre apprentissage."
+          "label": "What is your core role?",
+          "content": "My core role is software engineering with focus on backend development, system integration, REST API design, and scalable web application delivery."
         }
       ]
     },
     {
-      "title": "Tarification",
+      "title": "Technical Focus",
       "questions": [
         {
-          "label": "Combien coûte un projet?",
-          "content": "Le coût d'un projet dépend de nombreux facteurs, tels que la taille du projet, les fonctionnalités, le temps de développement, etc. Le montant initial de mes services web commence à 2000€, avec une moyenne comprise entre 3000€ et 10000€. Pour tout autre service de design ou de consulting, je facture généralement 450€ par jour."
+          "label": "What technologies do you use most often?",
+          "content": "I regularly work with Node.js, .NET, React, Angular, Laravel, PostgreSQL, MariaDB, and Prisma, depending on the project environment and delivery needs."
         },
         {
-          "label": "Comment fonctionne le paiement pour un projet?",
-          "content": "Je demande un acompte de 40% avant de commencer un projet, et les 60% restants après une livraison réussie. J'accepte les paiements par virement bancaire, PayPal, etc..."
+          "label": "What technical areas are you growing into?",
+          "content": "Right now I am expanding my focus in DevOps, especially CI/CD, automation, deployment workflows, and cloud infrastructure."
         },
         {
-          "label": "Combien de temps dure un projet?",
-          "content": "Il est difficile de donner une estimation précise, car chaque projet est différent, mais la majorité de mes travaux passés ont pris entre 2 semaines et 2 mois."
-        },
-        {
-          "label": "Est-ce que je propose des réductions?",
-          "content": "J'offre une réduction de 15% pour les étudiants et les organisations à but non lucratif."
+          "label": "What kind of problems do you enjoy solving?",
+          "content": "I enjoy solving operational bottlenecks through automation, API integration, reporting systems, and better data flows between teams and systems."
         }
       ]
     },
     {
-      "title": "Personnel",
+      "title": "Professional Direction",
       "questions": [
         {
-          "label": "Qu'est-ce que tu préfères dans ce travail?",
-          "content": "J'adore apprendre de nouvelles choses et pouvoir créer à peu près tout à partir de rien, créer de belles choses que les gens utiliseront et apprécieront."
+          "label": "What opportunities are you open to?",
+          "content": "I am open to software engineering opportunities, technical collaboration, and projects that involve backend systems, integrations, enterprise applications, and digital transformation."
         },
         {
-          "label": "Des passions en dehors du travail?",
-          "content": "J'adore ce que je fais, donc je passe généralement beaucoup de temps à travailler sur des projets personnels, la photographie, etc. Je suis aussi un grand accro au sport. Je vais souvent à la salle de sport et j'ai récemment commencé l'escalade !"
+          "label": "What defines your approach to software work?",
+          "content": "I value reliability, maintainability, and practical business impact. My approach is to build solutions that make processes clearer, faster, and easier to operate."
         }
       ]
     }
